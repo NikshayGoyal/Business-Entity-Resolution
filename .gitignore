@@ -1,0 +1,18 @@
+# Challenge data, submissions, and run artifacts
+/student_resource/
+/dataset/
+/submission/
+/output/
+/work/
+*.tsv
+*.zip
+*.safetensors
+*.pt
+*.pth
+
+# Local environments and notebook state
+.venv/
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
