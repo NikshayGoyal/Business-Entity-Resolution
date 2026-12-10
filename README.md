@@ -1,4 +1,4 @@
-# Business Entity Resolution | Amazon ML Challenge 2026
+﻿# Business Entity Resolution | Amazon ML Challenge 2026
 
 Link noisy business names and addresses from two independent sources to a deduplicated reference source. Each Source 1 business can match zero, one, or several records from Sources 2 and 3.
 
@@ -37,6 +37,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 python -m pip install -r requirements.txt
+python -m pip install ipykernel
 python -m pip check
 ```
 
@@ -88,3 +89,4 @@ For a small CPU smoke run, use a fixture with labeled links and nonlinks, enough
 | `output/run_config.json` | Effective settings, selected variant, elapsed time, test pair counts, and validator status |
 
 The two TSVs include one row per test Source 1 ID, with comma-separated targets in the second column. An empty list is represented by an empty field. Internal checks cover ID validity and candidate membership. The notebook runs the official validator when it finds a single copy under the data root. The validator checks the submission structure. Inspect the JSON metrics for scores.
+
